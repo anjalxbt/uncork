@@ -9,7 +9,7 @@ import (
 	"strconv"
 	"strings"
 
-	"gno.land/p/anjal/commitreveal"
+	"gno.land/p/g139fuw5e4twcfzcvzcm02fs553wp2xng98wxw27/commitreveal"
 )
 
 // Render is called by gnoweb to display the realm.

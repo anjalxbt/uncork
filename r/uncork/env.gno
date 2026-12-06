@@ -16,7 +16,7 @@ import (
 )
 
 // fallbackPath is used for links when the real realm path cannot be read.
-const fallbackPath = "gno.land/r/anjal/uncork"
+const fallbackPath = "gno.land/r/g139fuw5e4twcfzcvzcm02fs553wp2xng98wxw27/uncork"
 
 // caller returns the address of whoever called the current public function.
 // Call it only from code that runs directly under a public (crossing) function.
@@ -29,7 +29,7 @@ func height() int64 {
 	return runtime.ChainHeight()
 }
 
-// selfPath returns this realm's own package path, e.g. gno.land/r/anjal/uncork.
+// selfPath returns this realm's own package path, e.g. gno.land/r/g139fuw5e4twcfzcvzcm02fs553wp2xng98wxw27/uncork.
 func selfPath() string {
 	p := unsafe.CurrentRealm().PkgPath()
 	if !strings.HasPrefix(p, "gno.land/r/") {

@@ -12,7 +12,7 @@ Built for the Gnome Tavern hackathon.
 | Realm (the app) | https://latest.testnets.gno.land/r/g139fuw5e4twcfzcvzcm02fs553wp2xng98wxw27/uncork |
 | Package (the library) | https://latest.testnets.gno.land/p/g139fuw5e4twcfzcvzcm02fs553wp2xng98wxw27/commitreveal |
 | Chain | Onyx testnet, chain id `onyx-1` |
-| Demo video | _add link here_ |
+| Demo video | https://youtu.be/JbqS_4xABJo |
 
 A finished raffle, with its seed, winner and player list:
 

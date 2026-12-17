@@ -120,3 +120,7 @@ Built and tested with Gno v1.8.1, the version the Onyx testnet runs.
 - **Last-revealer bias.** A player who withholds their reveal can choose between two outcomes. Uncork records no-shows and supports a minimum number of reveals; the package exposes `Forfeited()` so a realm can attach a penalty.
 - **Secrets must be random.** A guessable secret could be brute-forced from its commitment before the reveal phase. Use 16 or more random bytes.
 - **Next:** optional GNOT deposits that no-shows lose, and more games (dice, card dealing) on top of the package.
+
+## License
+
+MIT, see [LICENSE](LICENSE). Code deployed to the Gno.land network is also subject to the Gno.land Network Interaction Terms.
